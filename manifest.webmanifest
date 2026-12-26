@@ -1,0 +1,17 @@
+{
+  "name": "Мохичехра и Улугбек",
+  "short_name": "Питомцы",
+  "description": "Игра с питомцами Мохичехрой и Улугбеком",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#ffe7ef",
+  "theme_color": "#ffd9c7",
+  "lang": "ru",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
